@@ -19,7 +19,6 @@ Focado em **Desenvolvimento Web**, **Inteligência de Dados**, **Web Scraping** 
 ![Spring Boot](https://shields.io)
 ![MySQL](https://shields.io)
 ![Git](https://shields.io)
-
 ---
 
 ### 🏆 Projetos em Destaque
