@@ -7,18 +7,13 @@ Focado em **Desenvolvimento Web**, **Inteligência de Dados**, **Web Scraping** 
 
 ---
 
-### 🚀 Tecnologias e Ferramentas
 
-![Python](https://shields.io)
-![JavaScript](https://shields.io)
-![TypeScript](https://shields.io)
-![Java](https://shields.io)
-![Node.js](https://shields.io)
-![React](https://shields.io)
-![Flask](https://shields.io)
-![Spring Boot](https://shields.io)
-![MySQL](https://shields.io)
-![Git](https://shields.io)
+## 🚀 Tecnologias e Ferramentas
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,nodejs,react,flask,spring,mysql,git&perline=5" />
+</p>
+
 ---
 
 ### 🏆 Projetos em Destaque
